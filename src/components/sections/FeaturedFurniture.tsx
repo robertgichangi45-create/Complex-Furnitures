@@ -30,7 +30,7 @@ export default function FeaturedFurniture() {
               title={product.title}
               category={product.category}
               index={i}
-              href={`/furniture#${categorySlugs[product.category] || "living-room"}`}
+              href={`/furniture/${categorySlugs[product.category] || "living-room"}`}
             />
           ))}
         </div>

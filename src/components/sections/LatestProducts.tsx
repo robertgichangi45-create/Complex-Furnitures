@@ -27,7 +27,7 @@ export default function LatestProducts() {
           {featuredProducts.slice(0, 8).map((product, i) => (
             <ScrollReveal key={product.title} delay={i * 0.05}>
               <Link
-                href={`/furniture#${categorySlugs[product.category] || "living-room"}`}
+                href={`/furniture/${categorySlugs[product.category] || "living-room"}`}
                 className="group relative block aspect-square rounded-xl overflow-hidden"
               >
                 <Image

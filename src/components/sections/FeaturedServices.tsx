@@ -10,13 +10,13 @@ const services = [
     title: "House Furniture",
     desc: "Premium furniture for every room in your home",
     icon: Sofa,
-    href: "/furniture#living-room",
+    href: "/furniture/living-room",
   },
   {
     title: "Office Furnishing",
     desc: "Professional workspaces with quality office furniture",
     icon: Briefcase,
-    href: "/furniture#office",
+    href: "/furniture/office",
   },
   {
     title: "Pest Control",
@@ -28,19 +28,19 @@ const services = [
     title: "Home Appliances",
     desc: "Modern appliances for everyday convenience",
     icon: Tv,
-    href: "/furniture#appliances",
+    href: "/furniture/appliances",
   },
   {
     title: "Kitchen Utensils",
     desc: "Quality cookers, microwaves, and kitchen essentials",
     icon: CookingPot,
-    href: "/furniture#appliances",
+    href: "/furniture/appliances",
   },
   {
     title: "Outdoor Furniture",
     desc: "Durable and stylish garden and patio furniture",
     icon: ArmchairIcon,
-    href: "/furniture#outdoor",
+    href: "/furniture/outdoor",
   },
 ];
 

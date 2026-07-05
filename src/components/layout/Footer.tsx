@@ -23,12 +23,12 @@ const quickLinks = [
 ];
 
 const services = [
-  { label: "House Furniture", href: "/furniture#living-room" },
-  { label: "Office Furniture", href: "/furniture#office" },
-  { label: "Home Appliances", href: "/furniture#appliances" },
-  { label: "Residential Pest Control", href: "/pest-control#residential" },
-  { label: "Commercial Pest Control", href: "/pest-control#commercial" },
-  { label: "Fumigation", href: "/pest-control#fumigation" },
+  { label: "House Furniture", href: "/furniture/living-room" },
+  { label: "Office Furniture", href: "/furniture/office" },
+  { label: "Home Appliances", href: "/furniture/appliances" },
+  { label: "Residential Pest Control", href: "/pest-control/residential" },
+  { label: "Commercial Pest Control", href: "/pest-control/commercial" },
+  { label: "Fumigation", href: "/pest-control/fumigation" },
 ];
 
 export default function Footer() {
